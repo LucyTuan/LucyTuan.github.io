@@ -7,7 +7,7 @@ subtitle: MS in Computer Vision, <a href='https://www.ri.cmu.edu/'>Carnegie Mell
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: true # crops the image to make it circular
+  image_circular: false # crops the image to make it circular
   more_info: >
     <p>Robotics Institute</p>
     <p>Carnegie Mellon University</p>
