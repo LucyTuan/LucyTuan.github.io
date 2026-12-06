@@ -118,6 +118,10 @@ a {
 
 // --------------------------------------------------------------- profile photo
 .profile {
+  @media (min-width: 576px) {
+    width: 24%; // theme default is 30%
+  }
+
   img {
     box-shadow: var(--site-shadow);
     outline: 1px solid var(--site-ring);
