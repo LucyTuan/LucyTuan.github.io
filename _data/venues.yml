@@ -7,3 +7,16 @@
 
 "Vision":
   color: "#009f36"
+
+# Published venues get a yellow badge; preprints keep the theme color.
+"3DV":
+  color: "var(--site-venue-published)"
+
+"ECCV":
+  color: "var(--site-venue-published)"
+
+"ECCVW":
+  color: "var(--site-venue-published)"
+
+"CVPRW":
+  color: "var(--site-venue-published)"

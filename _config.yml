@@ -397,6 +397,7 @@ filtered_bibtex_keywords:
     hal,
     html,
     inspirehep_id,
+    note,
     pdf,
     pmid,
     poster,
@@ -683,7 +684,6 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-# The CV page uses the rendercv format (_data/cv.yml), so no external JSON is fetched.
 jekyll_get_json:
 
 jsonresume:

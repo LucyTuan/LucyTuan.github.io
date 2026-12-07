@@ -27,6 +27,7 @@
   --global-footer-text-color: #9db5b1;
   --global-footer-link-color: #ffffff;
 
+  --site-venue-published: #f2c14e;
   --site-surface: #ffffff;
   --site-ring: rgba(29, 106, 99, 0.18);
   --site-shadow: 0 1px 2px rgba(18, 32, 30, 0.04), 0 8px 24px rgba(18, 32, 30, 0.06);
@@ -34,6 +35,7 @@
 }
 
 html[data-theme="dark"] {
+  --site-venue-published: #e3b341;
   --global-theme-color: #6ec6ba;
   --global-hover-color: #8fd8ce;
   --global-highlight-color: #e0a35c;
@@ -253,6 +255,12 @@ h2.category {
     letter-spacing: 0.05em;
     border-radius: 999px;
     padding: 0.2rem 0.6rem;
+
+    // Yellow published-venue badge needs dark text to stay readable.
+    &[style*="--site-venue-published"],
+    &[style*="--site-venue-published"] div {
+      color: #1a1d1c;
+    }
   }
 
   // Award ribbon uses the warm highlight so it stands apart from venue badges.

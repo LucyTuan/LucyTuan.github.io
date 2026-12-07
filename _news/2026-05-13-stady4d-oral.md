@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**Σ StaDy4D** was selected for an **Oral** at the CVPR 2026 GenRecon3D Workshop. 🎙️
+Our paper [Σ StaDy4D](https://sigma4reconstruct.github.io/) was selected for an Oral at the CVPR 2026 GenRecon3D Workshop! 🎙️
