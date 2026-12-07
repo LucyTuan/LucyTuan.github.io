@@ -14,7 +14,6 @@ Live at <https://LucyTuan.github.io>.
 | Profile photo image | `assets/img/prof_pic.jpg` (replace this file) |
 | Social / email / CV links | `_data/socials.yml` |
 | Publications | `_bibliography/papers.bib` |
-| CV page content (currently disabled) | `_data/cv.yml`, `_pages/cv.md` |
 | Projects | `_projects/*.md` (copy `5_template.md` to start a new one) |
 | Project categories & page intro | `_pages/projects.md` |
 | News items on the homepage | `_news/*.md` |
