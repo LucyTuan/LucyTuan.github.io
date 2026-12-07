@@ -2,8 +2,20 @@
 # Key is the lowercase last name; `firstname` lists every spelling used in papers.bib.
 "tsui":
   - firstname: ["Hao-Tang", "H.-T."]
-    url: https://henrytsui000.github.io/mypage/
+    url: https://henrytsui000.github.io/
 
 "kitani":
   - firstname: ["Kris", "Kris M.", "K."]
-    url: http://www.cs.cmu.edu/~kkitani/
+    url: https://kriskitani.github.io/
+
+"ugrinovic":
+  - firstname: ["Nicolás", "Nicolas", "N."]
+    url: https://nicolasugrinovic.github.io/
+
+"ma":
+  - firstname: ["Xiaoxuan", "X."]
+    url: https://shirleymaxx.github.io/
+
+"shiratori":
+  - firstname: ["Takaaki", "T."]
+    url: https://sites.google.com/view/takaaki-shiratori/home
